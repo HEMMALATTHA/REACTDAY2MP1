@@ -1,0 +1,11 @@
+.profile-age {
+  font-size: 18px;
+  color: darkgreen;
+  margin: 5px 0;
+}
+
+.profile-location {
+  font-size: 16px;
+  color: darkred;
+  margin: 5px 0;
+}
